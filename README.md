@@ -1,51 +1,26 @@
 # Simon Sheppard
 
-**Customer service & operations · Paid freelance web development · Independent software and quantitative research**
+**Application support · Software implementation · Technical operations**
 
-British professional with experience in customer-facing operations, specialist education and digital administration. I also build websites for clients and research algorithmic trading, automation and developer tooling independently.
+I bring customer-facing operations, specialist education and digital systems support to technical work. I help people use software, reproduce problems and test changes before handover. I’m publicly credited for the Oak Cottage Independent School website. My independent projects cover web QA, education software, data validation and AI-assisted engineering. [Oak Cottage](https://oak-cottage.uk/)
 
-## Selected projects
+I’m interested in English-speaking roles in Kraków or remote from Poland, especially in SaaS, education technology, fintech and digital services.
 
-### Oak Cottage — commissioned school website
-**Paid client project | Delivered**
-Designed and developed a responsive WordPress / Elementor Pro website for a specialist school. Work included custom navigation and front-end behaviour, downloadable information resources, hosting and DNS configuration, SSL, migration and troubleshooting.
-**Website:** https://oak-cottage.uk/
-**Tools:** WordPress, Elementor Pro, HTML, CSS, JavaScript, SiteGround.
+## Selected work
 
-### AI Champion / FTMO systematic trading research
-**Independent project | Active research, 2026 | Private implementation**
-Research into converting discretionary, multi-timeframe market analysis into testable algorithmic decision rules. Topics include supply/demand zones, market structure, session and news-related volatility, execution/management logic, data provenance, broker-feed differences, risk controls and out-of-sample evaluation. Compilation or passing software tests are not evidence of profitable strategies. A complete, independently verifiable performance result has **not** been established.
+| Project | Evidence |
+|---|---|
+| [Web delivery and regression QA](https://github.com/SiroGuitar/web-delivery-casebook) | Live school website credit, plus eight desktop and mobile browser checks on a separate Astro portfolio build. |
+| [Windows support toolkit](https://github.com/SiroGuitar/windows-support-toolkit) | A remote-display troubleshooting case and a PowerShell exercise that turns observations into the next diagnostic check. |
+| [Maths learning demo](https://github.com/SiroGuitar/maths-learning-demo) | An adult maths prototype case and a runnable FastAPI/SQLite demo with synthetic papers, question retrieval and error tests. |
+| [Market data reconciliation](https://github.com/SiroGuitar/market-data-reconciliation) | A two-feed example that checks timestamps, delayed records and provenance before reporting discrepancies. |
+| [Research validation lab](https://github.com/SiroGuitar/research-validation-lab) | Offline tests for point-in-time features, an append-only decision record and an evaluation that fails its sample-size requirement. |
+| [Local developer tooling](https://github.com/SiroGuitar/local-developer-tooling) | A fixture-only retrieval baseline and a case study on diagnosing and repairing an interface regression. |
 
-### MT5 trading automation & AI experiments
-**Independent R&D | Private code**
-Python and MQL5 prototypes exploring MetaTrader 5 connectivity, trading signals, account risk monitoring, multi-bot dashboards and experimental machine-learning components. Includes modular variants and research into monitoring and fail-safe operation. No live profitability or production reliability is claimed.
+## How I work
 
-### Ensemble strategy research / AutoEdge
-**Independent R&D | Private code**
-Experimental signal ensembles, backtesting workflows, walk-forward evaluation, optimisation tooling and risk-management interfaces. This is an engineering/research codebase, **not** a verified investment product.
+I start with the user’s problem and define what would count as a fix. I use AI assistance to develop and review implementations, then check the result against tests, logs or a reproducible example. The project notes describe my role, the checks performed and the limits of the evidence.
 
-### Parity AI — coding assistant experiments
-**Independent R&D | Private code**
-Explorations in AI-assisted code review, repository analysis, local model integration and development workflow automation. Features and performance require case-by-case validation; not presented as a completed commercial product.
+Outside technical projects, my background includes staff guidance in specialist education and professional guitar performance and production.
 
-### Signal / Source — experimental audio portfolio concept
-**Independent design research | Concept stage, 2026**
-Research and UX direction for an experimental music/sound studio portfolio, centred on showcasing original audio, credits and listening comparisons. Design research and concept planning only; not a shipped client website.
-
-## Skills and methods
-
-- **Client & business:** customer communication, operations, documentation, training and digital administration.
-- **Web:** WordPress, Elementor, HTML, CSS, JavaScript, hosting/DNS/SSL troubleshooting.
-- **Development & research:** Python, MQL5, Git/GitHub, MetaTrader 5, data processing, testing, backtesting design and technical documentation.
-- **Creative:** professional guitar performance, audio recording and music production.
-
-**Background:** BA (Hons) Professional Music Performance (2:1). Experience in customer service, SEND education, system administration, professional music and paid website development.
-
-## Availability and contact
-
-Seeking opportunities across customer support, operations, technical support, digital administration and web technology, particularly in Lublin, Poland and the UK. Accommodation is available in Lublin; Polish work authorisation would be required before taking employment.
-
-- LinkedIn: https://www.linkedin.com/in/simon-sheppard
-- Email: sheppard.simon@live.com
-
-*Portfolio note: Several technical projects are private for security and intellectual-property reasons. Project descriptions are not claims of verified profitability, commercial deployment, or independently audited performance.*
+**Contact** · [LinkedIn](https://www.linkedin.com/in/simon-sheppard) · [Email](mailto:sheppard.simon@live.com)
