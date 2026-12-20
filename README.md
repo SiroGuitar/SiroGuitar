@@ -4,7 +4,7 @@
 
 I administered Sleuth at a specialist school, helped staff troubleshoot software and trained colleagues to use it. I bring the same approach to my web work: reproduce the problem, test the change and leave a clear handover.
 
-For freelance web work, start with [WebKompas](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/webkompas.md), my [paid Oak Cottage WordPress work](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/oak-cottage.md), and [Blank Sky](https://blankskyofficial.co.uk/), my own live music site.
+For freelance web work, start with [WebKompas](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/webkompas.md), my [paid Oak Cottage WordPress work](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/oak-cottage.md), and [Blank Sky](https://blankskyofficial.co.uk/), my own live music site. [WebKompas UK website](https://webkompas.co.uk/) (HTTPS verification pending).
 
 I’m interested in English-speaking roles in Kraków or remote from Poland, especially in SaaS, education technology, fintech and digital services.
 
