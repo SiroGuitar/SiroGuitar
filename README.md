@@ -2,7 +2,9 @@
 
 **Application support · Software implementation · Technical operations**
 
-I bring customer-facing operations, specialist education and digital systems support to technical work. I help people use software, reproduce problems and test changes before handover. I’m publicly credited for the Oak Cottage Independent School website. My independent projects cover web QA, education software, data validation and AI-assisted engineering. [Oak Cottage](https://oak-cottage.uk/)
+I administered Sleuth at a specialist school, helped staff troubleshoot software and trained colleagues to use it. I bring the same approach to my web work: reproduce the problem, test the change and leave a clear handover.
+
+For freelance web work, start with [WebKompas](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/webkompas.md), my [paid Oak Cottage WordPress work](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/oak-cottage.md), and [Blank Sky](https://blankskyofficial.co.uk/), my own live music site.
 
 I’m interested in English-speaking roles in Kraków or remote from Poland, especially in SaaS, education technology, fintech and digital services.
 
@@ -10,8 +12,7 @@ I’m interested in English-speaking roles in Kraków or remote from Poland, esp
 
 | Project | Evidence |
 |---|---|
-| [Web delivery and regression QA](https://github.com/SiroGuitar/web-delivery-casebook) | Live school website credit, plus keyboard navigation, deep links and video fallback checked on my Astro portfolio. [SIRO case study](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/siro.md#december-2026-follow-up) |
-| [WebKompas](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/webkompas.md) | I built and tested an independent web studio portfolio, including a fictional primary school demo and the Blank Sky band project. |
+| [Web delivery casebook](https://github.com/SiroGuitar/web-delivery-casebook) | WebKompas studio, paid Oak Cottage WordPress work, the self-owned Blank Sky site and SIRO regression QA. |
 | [Windows support toolkit](https://github.com/SiroGuitar/windows-support-toolkit) | A remote-display troubleshooting case and a PowerShell exercise that turns observations into the next diagnostic check. |
 | [Maths learning demo](https://github.com/SiroGuitar/maths-learning-demo) | An adult maths prototype case and a runnable FastAPI/SQLite demo with synthetic papers, question retrieval and error tests. |
 | [Market data reconciliation](https://github.com/SiroGuitar/market-data-reconciliation) | A two-feed example that checks timestamps, delayed records and provenance before reporting discrepancies. |
