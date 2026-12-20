@@ -11,6 +11,7 @@ I’m interested in English-speaking roles in Kraków or remote from Poland, esp
 | Project | Evidence |
 |---|---|
 | [Web delivery and regression QA](https://github.com/SiroGuitar/web-delivery-casebook) | Live school website credit, plus keyboard navigation, deep links and video fallback checked on my Astro portfolio. [SIRO case study](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/siro.md#december-2026-follow-up) |
+| [WebKompas](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/webkompas.md) | I built and tested an independent web studio portfolio, including a fictional primary school demo and the Blank Sky band project. |
 | [Windows support toolkit](https://github.com/SiroGuitar/windows-support-toolkit) | A remote-display troubleshooting case and a PowerShell exercise that turns observations into the next diagnostic check. |
 | [Maths learning demo](https://github.com/SiroGuitar/maths-learning-demo) | An adult maths prototype case and a runnable FastAPI/SQLite demo with synthetic papers, question retrieval and error tests. |
 | [Market data reconciliation](https://github.com/SiroGuitar/market-data-reconciliation) | A two-feed example that checks timestamps, delayed records and provenance before reporting discrepancies. |
