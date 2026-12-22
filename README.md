@@ -4,7 +4,7 @@
 
 I administered Sleuth at a specialist school, helped staff troubleshoot software and trained colleagues to use it. I bring the same approach to my web work: reproduce the problem, test the change and leave a clear handover.
 
-For freelance web work, start with [WebKompas](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/webkompas.md), my [paid Oak Cottage WordPress work](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/oak-cottage.md), and [Blank Sky](https://blankskyofficial.co.uk/), my own live music site. [WebKompas UK website](https://webkompas.co.uk/) (HTTPS verification pending).
+For freelance web work, start with [WebKompas](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/webkompas.md), my [paid Oak Cottage WordPress work](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/oak-cottage.md), and [Blank Sky](https://blankskyofficial.co.uk/), my own live music site. [WebKompas UK website](https://webkompas.co.uk/) is live; the [engineering evidence](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/evidence/webkompas/verification.md) documents motion optimization, browser QA and verified HTTPS release.
 
 I’m interested in English-speaking roles in Kraków or remote from Poland, especially in SaaS, education technology, fintech and digital services.
 
@@ -12,7 +12,7 @@ I’m interested in English-speaking roles in Kraków or remote from Poland, esp
 
 | Project | Evidence |
 |---|---|
-| [Web delivery casebook](https://github.com/SiroGuitar/web-delivery-casebook) | WebKompas studio, paid Oak Cottage WordPress work, the self-owned Blank Sky site and SIRO regression QA. |
+| [Web delivery casebook](https://github.com/SiroGuitar/web-delivery-casebook) | Live WebKompas Astro/React studio with motion profiling and responsive QA, paid Oak Cottage WordPress work, the self-owned Blank Sky site and SIRO regression QA. |
 | [Windows support toolkit](https://github.com/SiroGuitar/windows-support-toolkit) | A remote-display troubleshooting case and a PowerShell exercise that turns observations into the next diagnostic check. |
 | [Maths learning demo](https://github.com/SiroGuitar/maths-learning-demo) | An adult maths prototype case and a runnable FastAPI/SQLite demo with synthetic papers, question retrieval and error tests. |
 | [Market data reconciliation](https://github.com/SiroGuitar/market-data-reconciliation) | A two-feed example that checks timestamps, delayed records and provenance before reporting discrepancies. |
