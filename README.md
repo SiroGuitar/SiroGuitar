@@ -6,7 +6,7 @@ I administered Sleuth at a specialist school, helped staff troubleshoot software
 
 For freelance web work, start with [WebKompas](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/webkompas.md), my [paid Oak Cottage WordPress work](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/cases/oak-cottage.md), and [Blank Sky](https://blankskyofficial.co.uk/), my own live music site. [WebKompas UK website](https://webkompas.co.uk/) is live; the [engineering evidence](https://github.com/SiroGuitar/web-delivery-casebook/blob/main/evidence/webkompas/verification.md) documents motion optimization, browser QA and verified HTTPS release.
 
-I’m interested in English-speaking roles in Kraków or remote from Poland, especially in SaaS, education technology, fintech and digital services.
+I’m based in the UK and interested in remote and UK-based roles, especially in SaaS, education technology, fintech and digital services.
 
 ## Selected work
 
