@@ -15,7 +15,7 @@ I'm UK-based and interested in remote and UK-based application support, implemen
 | [Windows support toolkit](https://github.com/SiroGuitar/windows-support-toolkit) | PowerShell diagnostic workflows and five synthetic troubleshooting scenarios, including evidence-based next checks without changing machine settings. |
 | [Web delivery casebook](https://github.com/SiroGuitar/web-delivery-casebook) | Paid WordPress delivery and self-owned Astro/React sites; responsive regression testing, accessibility checks, motion profiling and verified HTTPS releases. |
 | [Research validation lab](https://github.com/SiroGuitar/research-validation-lab) | Point-in-time input checks, SQLite decision records, duplicate/idempotency tests and an explicit insufficient-sample rejection. Research fixture, not a profitability claim. |
-| [Local developer tooling](https://github.com/SiroGuitar/local-developer-tooling) | Local retrieval over synthetic notes and a reproducible interface-regression diagnosis using a fake client; no production model calls. |
+| [Local LLM inference and developer tooling](https://github.com/SiroGuitar/local-developer-tooling/tree/main/inference-runtime) | AI-assisted local inference experiment: 1.73x aggregate token throughput in a narrow RTX 4090 benchmark, CUDA startup fault isolation, 16 offline admission tests and an explicit no-deployment gate. |
 
 ## Practical delivery
 
